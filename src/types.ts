@@ -17,13 +17,7 @@ export interface Env {
 export type JsonObject = Record<string, unknown>
 
 export type ModelKind =
-  | 'chat'
-  | 'completion'
-  | 'responses'
-  | 'embedding'
-  | 'image'
-  | 'audio'
-  | 'speech'
+  'chat' | 'completion' | 'responses' | 'embedding' | 'image' | 'audio' | 'speech'
 
 export type RouteHandler = (
   request: Request,
